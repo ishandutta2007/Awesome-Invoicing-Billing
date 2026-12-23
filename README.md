@@ -225,3 +225,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[WeasyPrint (`Kozea/WeasyPrint`) & Typst (`typst/typst`)](https://github.com)** for high-speed HTML/CSS and programmable markup engines generating crisp, localized PDF invoices at scale.
 
 - **[Mustangproject (`ZUGFeRD/mustangproject`)](https://github.com)** for an Apache-2.0 Java library and CLI generating and validating hybrid PDF/A-3 + XML European e-invoices (Factur-X / ZUGFeRD / EN 16931).
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Invoicing-Billing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Invoicing-Billing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Invoicing-Billing_growth.svg">
+  </picture>
+</a>
