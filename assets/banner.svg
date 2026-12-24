@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Invoicing &amp; Billing">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#334155" stroke-width="1" opacity="0.2">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M150 0 V320 M300 0 V320 M450 0 V320 M600 0 V320 M750 0 V320 M900 0 V320 M1050 0 V320"/>
+  </g>
+
+  <!-- Animated Background Orbs (behind text) -->
+  <circle cx="180" cy="90" r="110" fill="#38bdf8" opacity="0.08">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="230" r="130" fill="#34d399" opacity="0.08">
+    <animate attributeName="cx" values="1020;960;1020" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Background Flow / Chart Line (kept low opacity so foreground text is 100% clear) -->
+  <path d="M 60 270 Q 260 210, 460 245 T 860 190 T 1140 130" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" opacity="0.25" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Decorative Floating Pills (far right, never overlapping title/subtitle) -->
+  <g transform="translate(930, 52)" opacity="0.85">
+    <rect width="190" height="34" rx="17" fill="url(#cardGrad)" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="20" cy="17" r="5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">E-Invoicing &amp; Peppol</text>
+    <animateTransform attributeName="transform" type="translate" values="930,52; 930,44; 930,52" dur="5s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(960, 102)" opacity="0.85">
+    <rect width="175" height="34" rx="17" fill="url(#cardGrad)" stroke="#818cf8" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="20" cy="17" r="5" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Usage-Based Billing</text>
+    <animateTransform attributeName="transform" type="translate" values="960,102; 960,110; 960,102" dur="6s" repeatCount="indefinite"/>
+  </g>
+
+  <g transform="translate(920, 152)" opacity="0.85">
+    <rect width="205" height="34" rx="17" fill="url(#cardGrad)" stroke="#34d399" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="20" cy="17" r="5" fill="#818cf8">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">Recurring Subscriptions</text>
+    <animateTransform attributeName="transform" type="translate" values="920,152; 920,145; 920,152" dur="5.5s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (rendered last so always on top) -->
+  <g transform="translate(64, 115)">
+    <rect x="0" y="-36" width="132" height="24" rx="12" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="14" y="-20" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#38bdf8">AWESOME LIST</text>
+
+    <text x="0" y="22" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Invoicing &amp; Billing
+    </text>
+    <text x="0" y="60" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Billing, Metering &amp; E-Invoicing Engines
+    </text>
+    <rect x="0" y="82" width="180" height="4" rx="2" fill="url(#accentGrad)"/>
+  </g>
+</svg>
